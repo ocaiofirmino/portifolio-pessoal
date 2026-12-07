@@ -75,6 +75,17 @@ export const projects = [
 // timeline no estilo "git log" — cada experiência é um commit
 export const experience = [
   {
+    hash: "d9a640f",
+    role: "Operador de Telemarketing (Backoffice SAC)",
+    org: "Drogaria Venancio",
+    period: "Out 2026 — atual",
+    bullets: [
+      "Registro, classifico e atualizo ocorrências de clientes nos sistemas internos.",
+      "Faço a triagem e encaminho demandas para SAC, logística e lojas.",
+      "Acompanho as tratativas e mantenho os setores responsáveis informados sobre as pendências.",
+    ],
+  },
+  {
     hash: "a1c3f9e",
     role: "Assistente Administrativo",
     org: "Città Vet",
