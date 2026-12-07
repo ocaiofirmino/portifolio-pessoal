@@ -4,7 +4,7 @@ import { education, courses } from "../data/content";
 export default function Education() {
   return (
     <section className="max-w-5xl mx-auto px-6 py-24 border-t border-line">
-      <span className="font-mono text-sm text-accent">05 · formação</span>
+      <span className="font-mono text-sm text-accent">04 · formação</span>
       <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Estudo e cursos complementares</h2>
 
       <div className="grid sm:grid-cols-2 gap-14 mt-12">

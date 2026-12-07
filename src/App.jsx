@@ -16,10 +16,10 @@ export default function App() {
       <main>
         <Hero />
         <About />
-        <Skills />
-        <Projects />
         <Experience />
+        <Skills />
         <Education />
+        <Projects />
         <Contact />
       </main>
       <Footer />

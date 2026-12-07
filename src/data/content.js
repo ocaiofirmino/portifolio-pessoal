@@ -8,23 +8,23 @@ export const profile = {
   githubUrl: "https://github.com/ocaiofirmino",
   linkedin: "linkedin.com/in/caio-firmino-115344236",
   linkedinUrl: "https://linkedin.com/in/caio-firmino-115344236",
-  role: "Desenvolvedor Front-end",
+  role: "Suporte de TI N1 | Técnico de Suporte",
   summary:
-    "Estudante de Análise e Desenvolvimento de Sistemas na UNISUAM, focado em front-end. Construo interfaces com HTML, CSS, JavaScript e React, e uso Python e PHP quando o projeto pede. Antes de programar, passei anos resolvendo problema de gente em atendimento e gestão de equipe isso ainda molda como eu organizo um projeto.",
+    "Estudo Análise e Desenvolvimento de Sistemas na UNISUAM e estou em transição para suporte de TI. No backoffice do SAC da Drogaria Venancio, faço triagem e acompanho ocorrências em sistemas internos. Tenho prática com Windows e Linux, curso de manutenção de computadores e noções de redes.",
 };
 
 export const skills = [
   {
-    group: "Linguagens",
-    items: ["JavaScript", "PHP", "Python", "SQL", "HTML5", "CSS3", "React"],
+    group: "Atendimento e triagem",
+    items: ["Registro e classificação de ocorrências", "Acompanhamento e encaminhamento de demandas", "Orientação a usuários", "Comunicação com lojas e logística"],
   },
   {
-    group: "Sistemas & ferramentas",
-    items: ["Linux (Arch, NixOS, Fedora, Ubuntu)", "Windows", "VS Code", "XAMPP", "Git & GitHub", "MySQL", "PostgreSQL"],
+    group: "Base técnica para suporte",
+    items: ["Windows e Linux", "Montagem e manutenção de computadores", "Diagnóstico básico de hardware e software", "Fundamentos de redes"],
   },
   {
-    group: "Competências",
-    items: ["Lógica de programação", "Resolução de problemas", "Trabalho em equipe", "Suporte ao usuário"],
+    group: "Sistemas e ferramentas",
+    items: ["Sistemas internos e de vendas", "Excel intermediário", "Word e Outlook", "Git e GitHub"],
   },
 ];
 
@@ -92,12 +92,9 @@ export const experience = [
     org: "Città Vet",
     period: "Jun 2026 — Set 2026",
     bullets: [
-      "Geri a rotina administrativa da clínica, coordenando agenda de consultas, exames e procedimentos.",
-      "Supervisionei a equipe de atendimento e apoio, organizando escalas e otimizando o fluxo de trabalho.",
-      "Controlei estoque, caixa e contas a pagar/receber, mantendo a organização de dados e processos internos.",
-      "Realizei controle de escala, garantindo cobertura adequada e eficiência operacional.",
-      "Realizei a comissão dos veterinários, calculando e distribuindo pagamentos de forma precisa e transparente.",
-      "Realizei a comissão dos profissionais de estética, assegurando a correta remuneração e incentivando o desempenho da equipe.",
+      "Atualizei controles em Excel e conferi informações de exames e cobranças de laboratórios.",
+      "Atendi clientes e apoiei a organização de agendas, caixa e estoque.",
+      "Calculei comissões e acompanhei contas a pagar e a receber.",
     ],
   },
   {
@@ -106,8 +103,8 @@ export const experience = [
     org: "PetFun (Anteriormente Espaço Pet)",
     period: "Dez 2025 — Jun 2026",
     bullets: [
-      "Organizei demandas e mantive o controle das rotinas do setor.",
-      "Atendimento ao cliente e vendas ativas via televendas e WhatsApp.",
+      "Atendi clientes via WhatsApp e plataforma de televendas, esclarecendo dúvidas e acompanhando solicitações.",
+      "Organizei demandas operacionais e comerciais do setor.",
     ],
   },
   {
@@ -116,9 +113,8 @@ export const experience = [
     org: "Rede Pés e Patas",
     period: "Fev 2025 — Dez 2025",
     bullets: [
-      "Apoiei a gestão de pessoas e a organização das rotinas administrativas da loja.",
-      "Apoiei no controle da escala de funcionários, garantindo cobertura adequada e eficiência operacional.",
-      "Controle de estoque e fiscalização de caixa, reduzindo divergências no fechamento.",
+      "Orientei a equipe no uso do sistema de vendas e apoiei a resolução de problemas operacionais.",
+      "Apoiei a organização das escalas e as conferências de caixa e estoque.",
     ],
   },
   {
@@ -136,8 +132,13 @@ export const experience = [
 export const education = [
   {
     school: "UNISUAM",
-    degree: "Tecnólogo em Análise e Desenvolvimento de Sistemas (4º semestre)",
+    degree: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
     period: "2025 — atual",
+  },
+  {
+    school: "Senac",
+    degree: "Técnico em Logística",
+    period: "Concluído em jul/2023",
   },
   {
     school: "CIEP 223 Olympio Marquês dos Santos",
@@ -147,8 +148,8 @@ export const education = [
 ];
 
 export const courses = [
+  { name: "Montagem e Manutenção de Computadores", org: "MicroRio", status: "Concluído em nov/2021" },
+  { name: "Excel Intermediário", org: "Fundação Bradesco", status: "Concluído em out/2026" },
   { name: "Desenvolvedor Full Stack Júnior", org: "+praTi e Codifica", status: "Concluído em nov/2026" },
   { name: "Crie um site simples usando HTML, CSS e JavaScript", org: "Fundação Bradesco", status: "Concluído" },
-  { name: "Excel Intermediário", org: "Fundação Bradesco", status: "Concluído" },
-  { name: "Montagem e Manutenção de Computadores", org: "MicroRio", status: "Concluído" },
 ];

@@ -4,8 +4,8 @@ import { profile } from "../data/content";
 const facts = [
   { label: "Local", value: profile.location },
   { label: "Formação", value: "Análise e Desenvolvimento de Sistemas — UNISUAM (cursando)" },
-  { label: "Foco", value: "Front-end, com React, Python e PHP" },
-  { label: "Ambiente", value: "Linux (Arch, NixOS, Fedora, Ubuntu) e Windows" },
+  { label: "Foco", value: "Suporte N1 e atendimento ao usuário" },
+  { label: "Ambiente", value: "Windows e Linux" },
 ];
 
 export default function About() {
@@ -15,19 +15,19 @@ export default function About() {
         <div>
           <span className="font-mono text-sm text-accent">01 · sobre</span>
           <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink leading-snug">
-            Antes de código, veio rotina de balcão e agenda cheia.
+            Do atendimento ao suporte de TI.
           </h2>
           <div className="mt-6 space-y-4 text-ink-dim leading-relaxed">
             <p>
-              Passei os últimos anos em atendimento ao cliente e gestão de equipe de loja de
-              produtos pet a clínica veterinária. Fui eu quem organizou escala, controlou estoque e
-              fechou caixa quando a bagunça batia.
+              No SAC da Venancio, registro o que aconteceu, encaminho cada ocorrência para
+              o setor responsável e acompanho a tratativa. Na Pés e Patas, também orientei
+              colegas no uso do sistema de vendas e apoiei a resolução de problemas de loja.
             </p>
             <p>
-              Hoje aplico essa mesma disciplina em código: entendo o problema antes de sair
-              escrevendo, converso com quem vai usar o que eu construo, e não deixo pull request
-              solto sem revisão. Estudo Análise e Desenvolvimento de Sistemas na UNISUAM e construo projetos reais em paralelo do
-              front-end de uma academia ao site de uma clínica.
+              Quero levar essa experiência para o suporte de primeiro nível: entender o problema
+              do usuário, registrar o contexto com clareza e saber o que resolver ou encaminhar.
+              Estudo ADS e complemento essa formação com prática em Windows e Linux e um curso de
+              montagem e manutenção de computadores.
             </p>
           </div>
         </div>

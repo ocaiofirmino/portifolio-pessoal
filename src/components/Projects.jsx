@@ -4,8 +4,8 @@ import { projects } from "../data/content";
 export default function Projects() {
   return (
     <section id="projetos" className="max-w-5xl mx-auto px-6 py-24 border-t border-line">
-      <span className="font-mono text-sm text-accent">03 · projetos</span>
-      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Coisas que eu construí</h2>
+      <span className="font-mono text-sm text-accent">05 · projetos</span>
+      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Projetos complementares</h2>
 
       <div className="mt-14 flex flex-col gap-3">
         {projects.map((p, i) => (

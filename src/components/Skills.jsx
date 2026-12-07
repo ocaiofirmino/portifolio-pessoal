@@ -4,8 +4,8 @@ import { skills } from "../data/content";
 export default function Skills() {
   return (
     <section id="skills" className="max-w-5xl mx-auto px-6 py-24 border-t border-line">
-      <span className="font-mono text-sm text-accent">02 · skills</span>
-      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">O que eu uso pra construir</h2>
+      <span className="font-mono text-sm text-accent">03 · competências</span>
+      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Competências para suporte de TI</h2>
 
       <div className="grid sm:grid-cols-3 gap-10 mt-12">
         {skills.map((group, gi) => (

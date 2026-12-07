@@ -67,7 +67,7 @@ export default function Contact() {
       <span className="font-mono text-sm text-accent">06 · contato</span>
       <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Vamos conversar</h2>
       <p className="text-ink-dim mt-3 max-w-lg">
-        Tem uma vaga, um projeto ou só quer trocar uma ideia sobre código? Me manda uma mensagem.
+        Quer conversar sobre uma vaga de Suporte N1 ou Técnico de Suporte? Pode me chamar por aqui ou pelo LinkedIn.
       </p>
 
       <div className="grid md:grid-cols-[1fr_1.4fr] gap-14 mt-12">

@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "#sobre", label: "sobre" },
-  { href: "#skills", label: "skills" },
-  { href: "#projetos", label: "projetos" },
   { href: "#experiencia", label: "experiência" },
+  { href: "#skills", label: "competências" },
+  { href: "#projetos", label: "projetos" },
   { href: "#contato", label: "contato" },
 ];
 

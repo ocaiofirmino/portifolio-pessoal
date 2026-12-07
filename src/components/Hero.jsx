@@ -93,7 +93,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 1.5 }}
           className="font-mono text-accent text-base sm:text-lg mt-3"
         >
-          {profile.role} — UNISUAM, 4º semestre
+          {profile.role}
         </motion.p>
 
         <motion.p
@@ -112,10 +112,10 @@ export default function Hero() {
           className="flex flex-wrap gap-4 mt-9"
         >
           <a
-            href="#projetos"
+            href="#experiencia"
             className="px-5 py-3 bg-accent text-bg font-mono text-sm rounded-sm hover:bg-accent-dim transition-colors"
           >
-            Ver projetos
+            Ver experiência
           </a>
           <a
             href="/curriculo-caio-firmino.pdf"

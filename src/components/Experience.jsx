@@ -60,8 +60,8 @@ function Commit({ item, index }) {
 export default function Experience() {
   return (
     <section id="experiencia" className="max-w-5xl mx-auto px-6 py-24 border-t border-line">
-      <span className="font-mono text-sm text-accent">04 · experiência</span>
-      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">git log --oneline</h2>
+      <span className="font-mono text-sm text-accent">02 · experiência</span>
+      <h2 className="font-display text-3xl sm:text-4xl mt-3 text-ink">Experiência profissional</h2>
       <p className="text-ink-dim mt-3 max-w-lg">Clique em cada cargo para expandir os detalhes.</p>
 
       <ul className="mt-12 flex flex-col gap-8">
