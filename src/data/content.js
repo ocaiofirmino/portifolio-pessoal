@@ -53,12 +53,13 @@ export const projects = [
   {
     id: "junta-ai",
     name: "Junta.ai",
-    period: "2026 · projeto em grupo",
+    period: "2026 · projeto final do curso +praTi e Codifica",
     stack: ["React", "Vite", "Spring Boot", "PostgreSQL", "Azure"],
     description:
-      "Projeto em equipe, do curso. Colaboro no front-end com stack React + Vite, dentro de um fluxo de trabalho com Pull Requests e resolução de conflitos de versionamento no Git.",
+      "Assistente financeiro desenvolvido em equipe como projeto final do curso Desenvolvedor Full Stack Júnior da +praTi e Codifica. No front-end, desenvolvi a página de perfil em React e Vite e fiz ajustes de navegação e responsividade no celular.",
     href: "https://github.com/Junta-ai-br/junta-ai",
-    status: "Em desenvolvimento",
+    demoUrl: "https://junta-ai.com/",
+    status: "Publicado",
   },
   {
     id: "site-clima",
@@ -146,7 +147,7 @@ export const education = [
 ];
 
 export const courses = [
-  { name: "Desenvolvedor Full Stack Júnior", org: "+praTi e Codifica", status: "Cursando" },
+  { name: "Desenvolvedor Full Stack Júnior", org: "+praTi e Codifica", status: "Concluído em nov/2026" },
   { name: "Crie um site simples usando HTML, CSS e JavaScript", org: "Fundação Bradesco", status: "Concluído" },
   { name: "Excel Intermediário", org: "Fundação Bradesco", status: "Concluído" },
   { name: "Montagem e Manutenção de Computadores", org: "MicroRio", status: "Concluído" },
